@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For You ❤️</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+height:100vh;
+font-family: "Poppins", sans-serif;
+background: linear-gradient(135deg,#ff758c,#ff7eb3,#ffc3a0);
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+/* Romantic Letter Card */
+
+.letter{
+background:rgba(255,255,255,0.95);
+padding:40px;
+width:80%;
+max-width:750px;
+border-radius:25px;
+box-shadow:0 15px 50px rgba(0,0,0,0.25);
+text-align:center;
+z-index:2;
+backdrop-filter: blur(5px);
+}
+
+h1{
+font-family:"Brush Script MT",cursive;
+font-size:48px;
+color:#ff2e63;
+margin-bottom:10px;
+text-shadow:0 0 10px pink;
+}
+
+p{
+font-size:16px;
+line-height:1.8;
+color:#444;
+}
+
+/* Floating Hearts */
+
+.heart{
+position:absolute;
+bottom:-20px;
+color:#ff2e63;
+animation: float linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(0) scale(1);
+opacity:1;
+}
+100%{
+transform:translateY(-110vh) scale(1.6);
+opacity:0;
+}
+}
+
+/* Small background hearts */
+
+.bg-heart{
+position:absolute;
+color:rgba(255,255,255,0.2);
+font-size:120px;
+z-index:0;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg-heart" style="top:10%;left:5%;">❤</div>
+<div class="bg-heart" style="top:70%;left:80%;">❤</div>
+<div class="bg-heart" style="top:40%;left:85%;">❤</div>
+<div class="bg-heart" style="top:80%;left:10%;">❤</div>
+
+<div class="letter">
+
+<h1>For You ❤️</h1>
+
+<p>
+Hii, this is random but I want to write this appreciation letter for staying here by my side.
+Thank you for choosing me, for making me laugh, for making me happy, and for making me feel loved.
+Hindi mo alam kung gaano mo ako napapasaya kada magka-usap tayo. You bring light into my darkest world,
+and I want you to know that I truly appreciate everything that you do. Proud ako sa’yo, and no matter
+what happens, I will always stay by your side.
+</p>
+
+<p>
+You bring joy into my life every day, and I feel so lucky to experience being loved by you.
+Please don’t ever hesitate to talk to me whenever you have a problem or when you feel lonely,
+because I want you to remember that you don’t have to face everything alone.
+</p>
+
+<p>
+Your presence in my life means more than words can explain. Every small moment we share,
+every conversation, every laugh — they all become memories that I truly treasure.
+</p>
+
+<p>
+You inspire me to become a better person, and you give me a kind of happiness that feels genuine
+and warm. I’ll always be here cheering for you and supporting you.
+</p>
+
+</div>
+
+<script>
+
+function createHeart(){
+
+const heart=document.createElement("div");
+heart.className="heart";
+heart.innerHTML="❤";
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*25+15)+"px";
+heart.style.animationDuration=(Math.random()*4+4)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},7000);
+
+}
+
+setInterval(createHeart,200);
+
+</script>
+
+</body>
+</html>
